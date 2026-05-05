@@ -1,0 +1,37 @@
+{
+    "name": "SOLATIP - Solusi POS Terpadu",
+    "short_name": "SOLATIP",
+    "description": "Aplikasi POS terpadu untuk kasir, inventaris, barcode, dan laporan penjualan.",
+    "id": "/",
+    "start_url": "/kasir/dashboard",
+    "scope": "/",
+    "display": "standalone",
+    "orientation": "portrait-primary",
+    "background_color": "#f4f7f6",
+    "theme_color": "#0f766e",
+    "categories": ["business", "productivity"],
+    "shortcuts": [
+        {
+            "name": "Kasir POS",
+            "short_name": "Kasir",
+            "description": "Buka halaman transaksi kasir",
+            "url": "/kasir/pos",
+            "icons": [{"src": "/icons/solatip.svg", "sizes": "any", "type": "image/svg+xml"}]
+        },
+        {
+            "name": "Dashboard",
+            "short_name": "Dashboard",
+            "description": "Buka dashboard SOLATIP",
+            "url": "/",
+            "icons": [{"src": "/icons/solatip.svg", "sizes": "any", "type": "image/svg+xml"}]
+        }
+    ],
+    "icons": [
+        {
+            "src": "/icons/solatip.svg",
+            "sizes": "any",
+            "type": "image/svg+xml",
+            "purpose": "any maskable"
+        }
+    ]
+}
